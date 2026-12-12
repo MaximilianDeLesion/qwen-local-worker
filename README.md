@@ -27,6 +27,13 @@
 
 ## Установка в Antigravity
 
+**Через [skills.sh](https://skills.sh) (рекомендуется, работает для Antigravity, Claude Code, Cursor, Codex и др.):**
+```bash
+npx skills add MaximilianDeLesion/qwen-local-worker
+```
+
+Или вручную:
+
 **Windows (PowerShell):**
 ```powershell
 git clone https://github.com/MaximilianDeLesion/qwen-local-worker.git "$env:USERPROFILE\.gemini\config\skills\qwen-local-worker"
