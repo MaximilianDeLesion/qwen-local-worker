@@ -1,6 +1,6 @@
 # qwen-local-worker — Локальный Qwen-воркер для Antigravity
 
-**`qwen-local-worker`** — переносимый модульный скилл-аддон для Antigravity, который подключает локальную модель **Qwen** (через `OpenCode CLI --standalone` + `llama.cpp`, `Ollama`, `LM Studio` или любой OpenAI-compatible API) к оркестратору **[ProjectOrk](https://github.com/MaximilianDeLesion/ProjectOrk)** или для автономного выполнения изолированных задач.
+**`qwen-local-worker`** — переносимый модульный скилл-аддон для Antigravity, который подключает локальную модель **Qwen** (через `OpenCode CLI --standalone` + `llama.cpp`, `Ollama`, `LM Studio` или любой OpenAI-compatible API) к оркестратору **[Project-Ork](https://github.com/MaximilianDeLesion/Project-Ork)** или для автономного выполнения изолированных задач.
 
 > **Ноль облачных токенов на рутину:** типовые модули, юнит-тесты, парсеры, бойлерплейт и черновики текстов выполняются бесплатно на вашей локальной видеокарте.
 
@@ -51,7 +51,7 @@ pwsh -File "$env:USERPROFILE\.gemini\config\skills\qwen-local-worker\scripts\qwe
 pwsh -File "$env:USERPROFILE\.gemini\config\skills\qwen-local-worker\scripts\qwen-worker.ps1" -Mode ping
 ```
 
-### 3. Запуск воркера в изолированном `git worktree` (в связке с `ProjectOrk`)
+### 3. Запуск воркера в изолированном `git worktree` (в связке с `Project-Ork`)
 ```powershell
 pwsh -File "$env:USERPROFILE\.gemini\config\skills\qwen-local-worker\scripts\qwen-worker.ps1" `
   -Mode agent `
